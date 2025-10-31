@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('jay.jpg'); /* <-- replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container {
+    background: transparent;   /* <-- fully transparent */
+    text-align: center;
+    color: white;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px black;
+  }
+
+  label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 16px;
+    text-shadow: 1px 1px 2px black;
+  }
+
+  input {
+    width: 250px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background: rgba(0,0,0,0.3); /* semi-transparent input background */
+    color: white;
+    outline: none;
+  }
+
+  button {
+    margin-top: 20px;
+    width: 270px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  #result {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px black;
+  }
